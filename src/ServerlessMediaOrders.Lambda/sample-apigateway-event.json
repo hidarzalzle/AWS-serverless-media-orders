@@ -1,0 +1,10 @@
+{
+  "resource": "/process-order",
+  "path": "/process-order",
+  "httpMethod": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"orderId\":\"11111111-1111-1111-1111-111111111111\"}",
+  "isBase64Encoded": false
+}

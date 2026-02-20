@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessMediaOrders.Api", "src/ServerlessMediaOrders.Api/ServerlessMediaOrders.Api.csproj", "{31F981AF-E167-4EB5-B2FC-483D5F7A17D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessMediaOrders.Application", "src/ServerlessMediaOrders.Application/ServerlessMediaOrders.Application.csproj", "{A18CA382-3A56-45FB-963D-1B66A89BF3C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessMediaOrders.Domain", "src/ServerlessMediaOrders.Domain/ServerlessMediaOrders.Domain.csproj", "{9F2E367A-D0B4-4F0A-B1C7-2EA7BEA8BFF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessMediaOrders.Infrastructure", "src/ServerlessMediaOrders.Infrastructure/ServerlessMediaOrders.Infrastructure.csproj", "{F38E5884-8D8D-4DB6-BCEC-10FA4723BAB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessMediaOrders.Lambda", "src/ServerlessMediaOrders.Lambda/ServerlessMediaOrders.Lambda.csproj", "{77E4C691-BF53-495D-B140-36834E8D9070}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31F981AF-E167-4EB5-B2FC-483D5F7A17D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31F981AF-E167-4EB5-B2FC-483D5F7A17D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31F981AF-E167-4EB5-B2FC-483D5F7A17D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31F981AF-E167-4EB5-B2FC-483D5F7A17D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A18CA382-3A56-45FB-963D-1B66A89BF3C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A18CA382-3A56-45FB-963D-1B66A89BF3C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A18CA382-3A56-45FB-963D-1B66A89BF3C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A18CA382-3A56-45FB-963D-1B66A89BF3C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F2E367A-D0B4-4F0A-B1C7-2EA7BEA8BFF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F2E367A-D0B4-4F0A-B1C7-2EA7BEA8BFF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F2E367A-D0B4-4F0A-B1C7-2EA7BEA8BFF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F2E367A-D0B4-4F0A-B1C7-2EA7BEA8BFF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F38E5884-8D8D-4DB6-BCEC-10FA4723BAB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F38E5884-8D8D-4DB6-BCEC-10FA4723BAB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F38E5884-8D8D-4DB6-BCEC-10FA4723BAB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F38E5884-8D8D-4DB6-BCEC-10FA4723BAB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77E4C691-BF53-495D-B140-36834E8D9070}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77E4C691-BF53-495D-B140-36834E8D9070}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77E4C691-BF53-495D-B140-36834E8D9070}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77E4C691-BF53-495D-B140-36834E8D9070}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

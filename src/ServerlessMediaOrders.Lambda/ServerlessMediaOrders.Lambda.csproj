@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PublishReadyToRun>false</PublishReadyToRun>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Amazon.Lambda.APIGatewayEvents" Version="2.7.3" />
+		<PackageReference Include="Amazon.Lambda.Core" Version="2.8.0" />
+		<PackageReference Include="Amazon.Lambda.RuntimeSupport" Version="1.12.0" />
+		<PackageReference Include="Amazon.Lambda.Serialization.SystemTextJson" Version="2.4.5" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.0.0" />
+	</ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ServerlessMediaOrders.Application\ServerlessMediaOrders.Application.csproj" />
+    <ProjectReference Include="..\ServerlessMediaOrders.Infrastructure\ServerlessMediaOrders.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
